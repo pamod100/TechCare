@@ -1,0 +1,160 @@
+<resources>
+    <string name="app_name">TechCare</string>
+    <string name="profile_name">Pamod Dananjana</string>
+    <string name="rating">Rating • Not yet rated</string>
+    <string name="upload_profile_picture">Upload profile picture</string>
+    <string name="account">Account</string>
+    <string name="manage_profile">Manage profile</string>
+    <string name="manage_profile_description">Update your personal details</string>
+    <string name="payments">Payments</string>
+    <string name="cash">Cash</string>
+    <string name="cash_description">Enable cash payments</string>
+    <string name="cards">Cards</string>
+    <string name="cards_description">No cards saved</string>
+    <string name="activity">Activity</string>
+    <string name="my_bookings">My bookings</string>
+    <string name="my_bookings_description">See upcoming and past bookings</string>
+    <string name="my_services">My services</string>
+    <string name="my_services_description">See your active and past services</string>
+    <string name="messages">Messages</string>
+    <string name="messages_description">Continue conversations with professionals</string>
+    <string name="support">Support</string>
+    <string name="support_centre">Support centre</string>
+    <string name="support_centre_description">Get help or contact the SkillLink team</string>
+    <string name="terms_and_conditions">Terms &amp; Conditions</string>
+    <string name="terms_and_conditions_description">Review our guidelines and service terms</string>
+    <string name="faqs_and_maintenance">FAQs and maintenance tips for devices</string>
+    <string name="faqs_and_maintenance_description">Find answers and tips for your devices</string>
+
+    <string-array name="smartphone_types">
+        <item>Apple</item>
+        <item>Samsung</item>
+        <item>OnePlus</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="laptop_pc_types">
+        <item>Lenovo</item>
+        <item>HP</item>
+        <item>Dell</item>
+        <item>Samsung</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="tv_types">
+        <item>LED</item>
+        <item>OLED</item>
+        <item>QLED</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="ac_types">
+        <item>Split AC</item>
+        <item>Window AC</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="fridge_types">
+        <item>Single Door</item>
+        <item>Double Door</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="washing_machine_types">
+        <item>Top Load</item>
+        <item>Front Load</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="data_recovery_types">
+        <item>Hard Drive</item>
+        <item>SSD</item>
+        <item>Memory Card</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="virus_malware_removal_types">
+        <item>Windows</item>
+        <item>macOS</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="custom_pc_building_types">
+        <item>Gaming PC</item>
+        <item>Workstation</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="software_installation_types">
+        <item>Operating System</item>
+        <item>Antivirus</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="hardware_cleaning_types">
+        <item>Laptop</item>
+        <item>Desktop</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="home_network_setup_types">
+        <item>Router</item>
+        <item>Modem</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="smart_home_installation_types">
+        <item>Smart Speaker</item>
+        <item>Smart Light</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="tv_mounting_setup_types">
+        <item>LCD</item>
+        <item>Plasma</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="game_console_repair_types">
+        <item>PlayStation</item>
+        <item>Xbox</item>
+        <item>Nintendo</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="printer_setup_repair_types">
+        <item>Inkjet</item>
+        <item>Laser</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="tablet_repair_types">
+        <item>iPad</item>
+        <item>Samsung Galaxy Tab</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="smartwatch_repair_types">
+        <item>Apple Watch</item>
+        <item>Samsung Galaxy Watch</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="drone_repair_types">
+        <item>DJI</item>
+        <item>Parrot</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="camera_repair_types">
+        <item>DSLR</item>
+        <item>Mirrorless</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="audio_system_repair_types">
+        <item>Speaker</item>
+        <item>Amplifier</item>
+        <item>Other</item>
+    </string-array>
+</resources>
